@@ -1,0 +1,12 @@
+[Unit]
+Description=Binary fan control designed for orangePi 4 pro single board computers
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=
+Restart=on-failure
+User=root
+
+[Install]
+WantedBy=multi-user.target
